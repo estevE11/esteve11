@@ -7,6 +7,7 @@
  - 🤾 [Transformer-Based Temporal Modeling for Handball Action Recognition](https://www.linkedin.com/in/roger-esteve-sanchez-12a265175/#:~:text=Projects-,Bachelor%E2%80%99s%20Thesis%3A%20Transformer%2DBased%20Temporal%20Modeling%20for%20Handball%20Action%20Recognition,-Bachelor%E2%80%99s%20Thesis%3A%20Transformer): Deep learning pipeline for video-based handball action recognition.
 
 ### Open Handball
+ - ⏱️ [Timeout Card Studio](https://github.com/estevE11/timeout-card-studio): Design handball timeout cards with reusable templates and print-ready A5, A4 and A3 PDFs. [Live app](https://timeout-card-studio.vercel.app/).
  - 🎬 [open-handball-video](https://github.com/estevE11/open-handball-video): Local video analysis app for tagging match events and exporting clips.
  - 🖍️ [open-handball-tactics](https://github.com/estevE11/open-handball-tactics): Interactive tactics board for designing drills, animating plays, and collaborating live.
  - 📊 [open-handball-stats](https://github.com/estevE11/open-handball-stats): Offline-first match tracker with live event tagging, statistics, and PDF reports.
